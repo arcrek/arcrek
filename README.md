@@ -4,7 +4,7 @@ I'm an ICT student from Vietnam who turns late-night ideas into things that some
 
 ## things i've built
 
-- **VeriKey** *(private, WIP)* — a multifunction ESP32-S3 security key supporting FIDO2, OpenPGP, PIV, and OATH.
+- **[VeriKey](https://github.com/arcrek/VeriKey)** — an open-source, multi-MCU hardware security key (ESP32-S3 & STM32U585) with a zero-install [WebUSB Manager](https://verikey.datnd.io.vn/), supporting FIDO2/WebAuthn, OpenPGP, PIV, and OATH 2FA.
 - **[Telegram Order Bot](https://github.com/arcrek/TELEGRAM-ORDER-BOT)** — a self-hosted Telegram storefront with PayOS QR payments, balance payments, automatic digital delivery, and a React admin dashboard.
 - **[TMail](https://github.com/arcrek/tmail)** — a passwordless temporary-mail web app and API with automatic domain provisioning through Postfix and Stalwart JMAP.
 - **[Xray VLESS Go](https://github.com/arcrek/xray-vless-ws-go)** — a Go proxy server on xray-core with graceful shutdown, health checks, systemd integration, and self-updating rollback.
